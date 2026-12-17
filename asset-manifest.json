@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/static/css/main.4b4d7465.chunk.css",
-    "main.js": "/static/js/main.86cfbd54.chunk.js",
+    "main.css": "/static/css/main.575e936a.chunk.css",
+    "main.js": "/static/js/main.3df8ff76.chunk.js",
     "runtime-main.js": "/static/js/runtime-main.7c7d6aeb.js",
-    "static/js/2.94f5a79b.chunk.js": "/static/js/2.94f5a79b.chunk.js",
+    "static/js/2.d6fb84ef.chunk.js": "/static/js/2.d6fb84ef.chunk.js",
     "index.html": "/index.html",
-    "precache-manifest.36182da928b44cf4e46c9bc54e76192e.js": "/precache-manifest.36182da928b44cf4e46c9bc54e76192e.js",
+    "precache-manifest.69ddf9c2ac7ba8f68682286f592f3aef.js": "/precache-manifest.69ddf9c2ac7ba8f68682286f592f3aef.js",
     "service-worker.js": "/service-worker.js",
-    "static/js/2.94f5a79b.chunk.js.LICENSE.txt": "/static/js/2.94f5a79b.chunk.js.LICENSE.txt",
+    "static/js/2.d6fb84ef.chunk.js.LICENSE.txt": "/static/js/2.d6fb84ef.chunk.js.LICENSE.txt",
     "static/media/index.css": "/static/media/Montserrat-Regular.ee653992.ttf",
     "static/media/achievements.svg": "/static/media/achievements.f633798d.svg",
     "static/media/address_image.svg": "/static/media/address_image.3b021f8f.svg",
@@ -50,8 +50,8 @@
   },
   "entrypoints": [
     "static/js/runtime-main.7c7d6aeb.js",
-    "static/js/2.94f5a79b.chunk.js",
-    "static/css/main.4b4d7465.chunk.css",
-    "static/js/main.86cfbd54.chunk.js"
+    "static/js/2.d6fb84ef.chunk.js",
+    "static/css/main.575e936a.chunk.css",
+    "static/js/main.3df8ff76.chunk.js"
   ]
 }
